@@ -1,0 +1,54 @@
+# RevonLogin - by RevonMC
+premium:
+  # VERIFIED (recommended, secure): a player is premium ONLY if the server really verified him with Mojang
+  #   (his UUID is an online v4 UUID - this is what FastLogin premiumUuid / an online-mode proxy gives).
+  #   Names added with /rnpremium become PROTECTED: cracked players can't join with them.
+  # FLAG (insecure): anyone using a name added with /rnpremium skips login, even a cracked player.
+  mode: VERIFIED
+  # How long a protected premium name waits for FastLogin to confirm the owner before it is kicked
+  verify-wait-ticks: 100
+
+min-password-length: 4
+max-password-length: 32
+max-attempts: 5
+login-timeout-seconds: 60
+prompt-interval-ticks: 60
+
+# Commands allowed before login (lowercase, no slash)
+allowed-commands: [login, l, register, reg]
+
+messages:
+  title-register: "&6&lRevon Register"
+  subtitle-register: "&e/register pass pass"
+  title-login: "&6&lRevon Login"
+  subtitle-login: "&e/login pass"
+  chat-register: "&6Revon &8» &eUse &f/register <pass> <pass>"
+  chat-login: "&6Revon &8» &eUse &f/login <pass>"
+  premium-name-protected: "&cThis name belongs to a premium account.\n&eJoin using the original premium account."
+  admin-premium-ok-verified: "&a%name% is now protected: only the real premium account can use this name."
+  premium-verifying: "&eVerifying your premium account..."
+  premium: "&aYour premium account does not require login."
+  registered: "&aRegistered successfully. You are now logged in."
+  logged-in: "&aLogged in successfully."
+  already-registered: "&cYou are already registered. Use /login <pass>."
+  not-registered: "&cYou are not registered. Use /register <pass> <pass>."
+  already-logged: "&cYou are already logged in."
+  mismatch: "&cPasswords do not match."
+  too-short: "&cPassword must be at least %min% characters."
+  too-long: "&cPassword must be at most %max% characters."
+  wrong-password: "&cWrong password. (%left% attempts left)"
+  too-many-attempts: "&cToo many wrong attempts."
+  timeout: "&cLogin timeout."
+  not-logged: "&cYou must login first."
+  usage-register: "&cUsage: /register <pass> <pass>"
+  usage-login: "&cUsage: /login <pass>"
+  no-permission: "&cNo permission."
+  admin-unregistered: "&aUnregistered %name%. They must register again."
+  admin-pass-changed: "&aPassword of %name% changed."
+  admin-not-found: "&c%name% has no password account."
+  admin-premium-ok: "&a%name% is now a premium account (no login needed)."
+  admin-premium-fail: "&c%name% is not a premium (Mojang) account."
+  admin-premium-error: "&cCould not reach Mojang. Try again later."
+  admin-usage: "&cUsage: /rnlogin unregister <name> | /rnlogin pass <name> <newpass>"
+  admin-usage-premium: "&cUsage: /rnpremium <name>"
+  invalid-name: "&cInvalid player name."
